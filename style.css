@@ -1,0 +1,86 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #000;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #111;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo img {
+  height: 30px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 16px;
+}
+
+.banner {
+  height: 320px; 
+  background: url("images/banner.png") center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end; 
+  padding: 20px 40px; 
+}
+
+.banner h1 {
+  font-size: 36px;
+  margin-bottom: 10px; 
+}
+
+.banner p {
+  font-size: 18px;
+  max-width: 500px;
+  margin-top: 20px; 
+}
+
+.row {
+  margin: 20px;
+}
+
+.row h2 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.scroll-container {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.scroll-container img {
+  width: 180px;
+  height: 260px;
+  border-radius: 6px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.scroll-container::-webkit-scrollbar {
+  display: none;
+}
